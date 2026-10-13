@@ -49,7 +49,6 @@
     "dostupne_velikosti": [39, 40, 41, 42, 43, 44, 45, 46],
     "skladem": true
   },
-
   {
     "id": 6,
     "nazev": "New Balance 550 Syracuse",
@@ -150,7 +149,6 @@
     "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
     "skladem": true
   },
-
   {
     "id": 16,
     "nazev": "Adidas Stan Smith White Beam Orange GS",
@@ -212,7 +210,7 @@
     "skladem": true
   },
   {
-    "id": 23,
+    "id": 22,
     "nazev": "Salomon XT-Whisper Silver Lunar Rock",
     "znacka": "Salomon",
     "cena": 5199,
@@ -222,7 +220,7 @@
     "skladem": true
   },
   {
-    "id": 25,
+    "id": 23,
     "nazev": "Vans Old Skool 36 LX Souvenir Oatmeal",
     "znacka": "Vans",
     "cena": 2199,
@@ -232,7 +230,7 @@
     "skladem": true
   },
   {
-    "id": 26,
+    "id": 24,
     "nazev": "Vans Knu Skool Grey",
     "znacka": "Vans",
     "cena": 2499,
@@ -242,7 +240,7 @@
     "skladem": true
   },
   {
-    "id": 27,
+    "id": 25,
     "nazev": "On Cloudmonster Void All Black W",
     "znacka": "On",
     "cena": 4499,
@@ -252,7 +250,7 @@
     "skladem": true
   },
   {
-    "id": 28,
+    "id": 26,
     "nazev": "On Cloudtilt Black Ivory",
     "znacka": "On",
     "cena": 4199,
@@ -262,7 +260,7 @@
     "skladem": true
   },
   {
-    "id": 29,
+    "id": 27,
     "nazev": "Ugg Lowmel Sand",
     "znacka": "Ugg",
     "cena": 3899,
@@ -272,7 +270,7 @@
     "skladem": true
   },
   {
-    "id": 30,
+    "id": 28,
     "nazev": "Ugg Tazz Slipper Sand W",
     "znacka": "Ugg",
     "cena": 3299,
@@ -282,7 +280,7 @@
     "skladem": true
   },
   {
-    "id": 31,
+    "id": 29,
     "nazev": "Ugg Classic Ultra Mini Thundersloud GS",
     "znacka": "Ugg",
     "cena": 4199,
