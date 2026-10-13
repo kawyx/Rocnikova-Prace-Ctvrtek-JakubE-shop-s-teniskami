@@ -1,0 +1,315 @@
+[
+  {
+    "id": 1,
+    "nazev": "Nike Air Force 1 '07 White",
+    "znacka": "Nike",
+    "cena": 2999,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/nike-air-force-1-low-07-white-1.jpg",
+    "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45],
+    "skladem": true
+  },
+  {
+    "id": 2,
+    "nazev": "Nike Dunk Low Grey Fog",
+    "znacka": "Nike",
+    "cena": 3199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/nike-dunk-low-grey-fog-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 3,
+    "nazev": "Nike Air Max 90 Anthracite Black",
+    "znacka": "Nike",
+    "cena": 3799,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/nike-air-max-90-anthracite-black-1.jpg",
+    "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
+    "skladem": true
+  },
+  {
+    "id": 4,
+    "nazev": "Nike Blazer Mid '77 Vintage White",
+    "znacka": "Nike",
+    "cena": 2799,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/nike-blazer-mid-77-vintage-white-black-1.jpg",
+    "dostupne_velikosti": [37, 38, 39, 40, 41, 42, 43, 44, 45],
+    "skladem": true
+  },
+  {
+    "id": 5,
+    "nazev": "Nike Air ZoomVomero 5 Tripple Black",
+    "znacka": "Nike",
+    "cena": 4199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/nike-air-zoom-vomero-5-triple-black-1.jpg",
+    "dostupne_velikosti": [39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+
+  {
+    "id": 6,
+    "nazev": "New Balance 550 Syracuse",
+    "znacka": "New Balance",
+    "cena": 3499,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/new-balance-550-syracuse-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 7,
+    "nazev": "New Balance 9060 Grey Matter Reflection",
+    "znacka": "New Balance",
+    "cena": 5499,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/new-balance-9060-grey-matter-reflection-1.jpg",
+    "dostupne_velikosti": [40, 41, 42, 43, 44, 45, 46, 47, 48],
+    "skladem": true
+  },
+  {
+    "id": 8,
+    "nazev": "New Balance 327 Turtle Dove Munsell White",
+    "znacka": "New Balance",
+    "cena": 2899,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/new-balance-327-turtle-dove-munsell-white-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44],
+    "skladem": true
+  },
+  {
+    "id": 9,
+    "nazev": "New Balance 2002R Eclipse Navy",
+    "znacka": "New Balance",
+    "cena": 4299,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/new-balance-2002r-eclipse-navy.jpg",
+    "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
+    "skladem": true
+  },
+  {
+    "id": 10,
+    "nazev": "New Balance 550 Salt and Pepper",
+    "znacka": "New Balance",
+    "cena": 2599,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/new-balance-550-salt-and-pepper.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48],
+    "skladem": true
+  },
+
+  {
+    "id": 11,
+    "nazev": "Asics Gel-Kayano 14 White Ivory",
+    "znacka": "Asics",
+    "cena": 4299,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/asics-gel-kayano-14-white-ivory-1.jpg",
+    "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 12,
+    "nazev": "Asics Gel-Nimbus 10.1 Min Nano",
+    "znacka": "Asics",
+    "cena": 4799,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/asics-gel-nimbus-10-1-min-nano-1.jpg",
+    "dostupne_velikosti": [39, 40, 41, 42, 43, 44, 45, 46, 47],
+    "skladem": true
+  },
+  {
+    "id": 13,
+    "nazev": "Asics GT-2160 Black Pure Silver",
+    "znacka": "Asics",
+    "cena": 3599,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/asics-gt-2160-black-pure-silver-1.jpg",
+    "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45],
+    "skladem": true
+  },
+  {
+    "id": 14,
+    "nazev": "Asics Gel-NYC White Glacier Grey",
+    "znacka": "Asics",
+    "cena": 3999,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/asics-gel-nyc-white-glacier-grey-1.jpg",
+    "dostupne_velikosti": [39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 15,
+    "nazev": "Asics Gel-Cumulus 16 Cinnamon Pure Silver",
+    "znacka": "Asics",
+    "cena": 2199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/asics-gel-cumulus-16-cinnamon-pure-silver-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
+    "skladem": true
+  },
+
+  {
+    "id": 16,
+    "nazev": "Adidas Stan Smith White Beam Orange GS",
+    "znacka": "Adidas",
+    "cena": 2499,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/adidas-stan-smith-white-beam-orange-gs-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48],
+    "skladem": true
+  },
+  {
+    "id": 17,
+    "nazev": "Adidas Campus 00s Grey Gum",
+    "znacka": "Adidas",
+    "cena": 2999,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/adidas-campus-00s-grey-gum-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 18,
+    "nazev": "Adidas Samba OG Collegiate Green Gum",
+    "znacka": "Adidas",
+    "cena": 3199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/adidas-samba-og-collegiate-green-gum-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
+    "skladem": true
+  },
+  {
+    "id": 19,
+    "nazev": "Adidas Superstar Core Black Cloud White Gold",
+    "znacka": "Adidas",
+    "cena": 2799,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/adidas-superstar-core-black-cloud-white-gold-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48],
+    "skladem": true
+  },
+  {
+    "id": 20,
+    "nazev": "Adidas Spezial Black Gum",
+    "znacka": "Adidas",
+    "cena": 2999,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/adidas-handball-spezial-black-gum-1.jpg",
+    "dostupne_velikosti": [37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 21,
+    "nazev": "Salomon XT-Pathway Metallic White Copper",
+    "znacka": "Salomon",
+    "cena": 4799,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/salomon-xt-pathway-metallic-white-copper-1.jpg",
+    "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
+    "skladem": true
+  },
+  {
+    "id": 22,
+    "nazev": "Salomon Speedcross 6 !!!!TADY CHYBÍ OBRÁZEK!!!!",
+    "znacka": "Salomon",
+    "cena": 3999,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/salomon-speedcross-6.jpg",
+    "dostupne_velikosti": [39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 23,
+    "nazev": "Salomon XT-Whisper Silver Lunar Rock",
+    "znacka": "Salomon",
+    "cena": 5199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/salomon-xt-whisper-silver-lunar-rock-1.jpg",
+    "dostupne_velikosti": [40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 24,
+    "nazev": "Salomon X Ultra 4 !!! TADY CHYBÍ OBRÁZEK!!!!",
+    "znacka": "Salomon",
+    "cena": 4199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/salomon-x-ultra-4.jpg",
+    "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 25,
+    "nazev": "Vans Old Skool 36 LX Souvenir Oatmeal",
+    "znacka": "Vans",
+    "cena": 2199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/vans-old-skool-36-lx-souvenir-oatmeal-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48],
+    "skladem": true
+  },
+  {
+    "id": 26,
+    "nazev": "Vans Knu Skool Grey",
+    "znacka": "Vans",
+    "cena": 2499,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/vans-knu-skool-grey-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 27,
+    "nazev": "On Cloudmonster Void All Black W",
+    "znacka": "On",
+    "cena": 4499,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/on-running-cloudmonster-void-all-black-w-1.jpg",
+    "dostupne_velikosti": [39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 28,
+    "nazev": "On Cloudtilt Black Ivory",
+    "znacka": "On",
+    "cena": 4199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/on-running-cloudtilt-black-ivory-1.jpg",
+    "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 29,
+    "nazev": "Ugg Lowmel Sand",
+    "znacka": "Ugg",
+    "cena": 3899,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/ugg-lowmel-sand-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41],
+    "skladem": true
+  },
+  {
+    "id": 30,
+    "nazev": "Ugg Tazz Slipper Sand W",
+    "znacka": "Ugg",
+    "cena": 3299,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/ugg-tazz-slipper-sand-w-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41],
+    "skladem": true
+  },
+  {
+    "id": 31,
+    "nazev": "Ugg Classic Ultra Mini Thundersloud GS",
+    "znacka": "Ugg",
+    "cena": 4199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/ugg-classic-ultra-mini-thundercloud-gs-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41],
+    "skladem": true
+  }
+]

@@ -1,0 +1,1 @@
+fetch('sneakers.json')
