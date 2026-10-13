@@ -25,7 +25,7 @@
     "znacka": "Nike",
     "cena": 3799,
     "mena": "CZK",
-    "obrazek": "sneakers-imgs/nike-air-max-90-anthracite-black-1.jpg",
+    "obrazek": "sneakers-imgs/nike-air-max-90-anthracite-black-1.png",
     "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
     "skladem": true
   },
@@ -66,7 +66,7 @@
     "znacka": "New Balance",
     "cena": 5499,
     "mena": "CZK",
-    "obrazek": "sneakers-imgs/new-balance-9060-grey-matter-reflection-1.jpg",
+    "obrazek": "sneakers-imgs/new-balance-9060-grey-matter-reflection-1.png",
     "dostupne_velikosti": [40, 41, 42, 43, 44, 45, 46, 47, 48],
     "skladem": true
   },
@@ -100,7 +100,6 @@
     "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48],
     "skladem": true
   },
-
   {
     "id": 11,
     "nazev": "Asics Gel-Kayano 14 White Ivory",
@@ -147,7 +146,7 @@
     "znacka": "Asics",
     "cena": 2199,
     "mena": "CZK",
-    "obrazek": "sneakers-imgs/asics-gel-cumulus-16-cinnamon-pure-silver-1.jpg",
+    "obrazek": "sneakers-imgs/asics-gel-cumulus-16-cinnamon-pure-silver-1.png",
     "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
     "skladem": true
   },
@@ -213,16 +212,6 @@
     "skladem": true
   },
   {
-    "id": 22,
-    "nazev": "Salomon Speedcross 6 !!!!TADY CHYBÍ OBRÁZEK!!!!",
-    "znacka": "Salomon",
-    "cena": 3999,
-    "mena": "CZK",
-    "obrazek": "sneakers-imgs/salomon-speedcross-6.jpg",
-    "dostupne_velikosti": [39, 40, 41, 42, 43, 44, 45, 46],
-    "skladem": true
-  },
-  {
     "id": 23,
     "nazev": "Salomon XT-Whisper Silver Lunar Rock",
     "znacka": "Salomon",
@@ -230,16 +219,6 @@
     "mena": "CZK",
     "obrazek": "sneakers-imgs/salomon-xt-whisper-silver-lunar-rock-1.jpg",
     "dostupne_velikosti": [40, 41, 42, 43, 44, 45, 46],
-    "skladem": true
-  },
-  {
-    "id": 24,
-    "nazev": "Salomon X Ultra 4 !!! TADY CHYBÍ OBRÁZEK!!!!",
-    "znacka": "Salomon",
-    "cena": 4199,
-    "mena": "CZK",
-    "obrazek": "sneakers-imgs/salomon-x-ultra-4.jpg",
-    "dostupne_velikosti": [38, 39, 40, 41, 42, 43, 44, 45, 46],
     "skladem": true
   },
   {
@@ -258,7 +237,7 @@
     "znacka": "Vans",
     "cena": 2499,
     "mena": "CZK",
-    "obrazek": "sneakers-imgs/vans-knu-skool-grey-1.jpg",
+    "obrazek": "sneakers-imgs/vans-knu-skool-grey-1.png",
     "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
     "skladem": true
   },
@@ -308,7 +287,7 @@
     "znacka": "Ugg",
     "cena": 4199,
     "mena": "CZK",
-    "obrazek": "sneakers-imgs/ugg-classic-ultra-mini-thundercloud-gs-1.jpg",
+    "obrazek": "sneakers-imgs/ugg-classic-ultra-mini-thundercloud-gs-1.png",
     "dostupne_velikosti": [36, 37, 38, 39, 40, 41],
     "skladem": true
   }
