@@ -2,65 +2,50 @@
 <html lang="cs">
 <head>
     <meta charset="UTF-8">
-    <title>Seznam bot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAWSNKRS Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">KAW<span>SNKRS</span> Store</a>
+            
+            <nav class="categories">
+                <button type="button" data-brand="ALL" class="active">ALL</button>
+                <button type="button" data-brand="Nike">Nike</button>
+                <button type="button" data-brand="Adidas">Adidas</button>
+                <button type="button" data-brand="New Balance">New Balance</button>
+                <button type="button" data-brand="Ugg">UGG</button>
+                <button type="button" data-brand="Asics">Asics</button>
+                <button type="button" data-brand="Vans">Vans</button>
+                <button type="button" data-brand="On">On</button>
+                <button type="button" data-brand="Salomon">Salomon</button>
+            </nav>
 
+            <div class="navbar-right">
+                <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text"id="searchInput"placeholder="Search products...">
+                </div>
 
-    <!-- Sem se budou jednotlivé boty generovat -->
-    <div id="seznam-bot"></div>
+                <a href="kosik.html" class="cart">
+                <i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="hero">
 
-    <script>
-        // TADY JE ZMĚNA NÁZVU SOUBORU
-        fetch('sneakers.json')
-            .then(response => {
-                if (!response.ok) {
-                    throw new Error('Soubor sneakers.json se nepodařilo načíst (chyba ' + response.status + ')');
-                }
-                return response.json();
-            })
-            .then(data => {
-                console.log("Načtená data:", data);
+            <div class="hero-content">
+                <h1>FIND YOUR<span>FAVOURITE PAIR.</span></h1>
+                </div>
 
-                const kontejner = document.getElementById('seznam-bot');
-                kontejner.innerHTML = "";
+            </div>
+        <section class="products" id="products"></section>
+    </main>
 
-                // Projdeme všechny boty v JSONu....
-                data.forEach(bota => {
-                    const div = document.createElement('div');
-                    div.style.marginBottom = "30px";
-                    div.style.borderBottom = "1px solid #ccc";
-                    div.style.paddingBottom = "15px";
-
-                    // Pojistka pro velikosti
-                    let velikostiHtml = "<p>Dostupné velikosti: Neuvedeno</p>";
-                    if (bota.dostupne_velikosti && Array.isArray(bota.dostupne_velikosti)) {
-                        velikostiHtml = `
-                            <p>Dostupné velikosti:</p>
-                            <ul>
-                                ${bota.dostupne_velikosti.map(velikost => `<li>${velikost}</li>`).join('')}
-                            </ul>
-                        `;
-                    }
-
-                    // Sestavení obsahu pro botu
-                    div.innerHTML = `
-                        <h2>${bota.nazev || "Bez názvu"}</h2>
-                        <p>Značka: ${bota.znacka || "Neuvedeno"}</p>
-                        <p>Cena: ${bota.cena || 0} ${bota.mena || "CZK"}</p>
-                        <p>Skladem: ${bota.skladem ? "Ano" : "Ne"}</p>
-                        <img src="${bota.obrazek || ''}" alt="${bota.nazev || 'Bota'}" width="150">
-                        ${velikostiHtml}
-                    `;
-
-                    kontejner.appendChild(div);
-                });
-            })
-            .catch(error => {
-                console.error('Chyba:', error);
-                document.getElementById('seznam-bot').innerHTML = "<p>Chyba při načítání dat!</p>";
-            });
-    </script>
-
+    <script src="script.js"></script>
 </body>
 </html>

@@ -288,5 +288,116 @@
     "obrazek": "sneakers-imgs/ugg-classic-ultra-mini-thundercloud-gs-1.png",
     "dostupne_velikosti": [36, 37, 38, 39, 40, 41],
     "skladem": true
+  },
+  {
+    "id": 30,
+    "nazev": "Ugg Classic Ultra Mini Platform Boot Chestnut",
+    "znacka": "Ugg",
+    "cena": 3650,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/ugg-classic-ultra-mini-platform-boot-chestnut-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43],
+    "skladem": true
+  },
+  {
+    "id": 31,
+    "nazev": "Ugg Goldenstar Evelina Clog Burnt Cedar",
+    "znacka": "Ugg",
+    "cena": 6000,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/ugg-goldenstar-evelina-clog-burnt-ca cedar-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40],
+    "skladem": true
+  },
+  {
+    "id": 32,
+    "nazev": "Vans Knu Skool Navy White",
+    "znacka": "Vans",
+    "cena": 2199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/vans-knu-skool-navy-white-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 33,
+    "nazev": "Vans OTW Old Skool 36 Pearlized Pack Pink Black",
+    "znacka": "Vans",
+    "cena": 5750,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/vans-otw-old-skool-36-pearlized-pack-pink-black.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42, 43, 44],
+    "skladem": true
+  },
+  {
+    "id": 34,
+    "nazev": "Vans Old Skool 36 LX Souvenir Black",
+    "znacka": "Vans",
+    "cena": 3999,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/vans-old-skool-36-lx-souvenir-black-1.jpg",
+    "dostupne_velikosti": [39, 40, 41, 42, 43, 44, 45, 46],
+    "skladem": true
+  },
+  {
+    "id": 35,
+    "nazev": "On Running Cloud 6 Ash Cinder",
+    "znacka": "On",
+    "cena": 4299,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/on-running-cloud-6-ash-cinder-1.jpg",
+    "dostupne_velikosti": [37, 38, 39, 40, 41, 42],
+    "skladem": true
+  },
+  {
+    "id": 36,
+    "nazev": "On Running Cloudmonster 1 Black",
+    "znacka": "On",
+    "cena": 4399,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/on-running-cloudmonster-1-black-1.jpg",
+    "dostupne_velikosti": [39,40, 41, 42, 43, 44, 45],
+    "skladem": true
+  },
+  {
+    "id": 37,
+    "nazev": "On Running Cloudtilt Black Eclipse",
+    "znacka": "On",
+    "cena": 4199,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/on-running-cloudtilt-black-eclipse-1.jpg",
+    "dostupne_velikosti": [36, 37, 38, 39, 40, 41, 42],
+    "skladem": true
+  },
+  {
+    "id": 38,
+    "nazev": "Salomon Speedcross 3 Ribbon Sandy Liang Black Pink",
+    "znacka": "Salomon",
+    "cena": 5899,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/salomon-speedcross-3-ribbon-sandy-liang-black-pink-1.jpg",
+    "dostupne_velikosti": [37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
+    "skladem": true
+  },
+  {
+    "id": 39,
+    "nazev": "Salomon RX Marie-Jeanne Black",
+    "znacka": "Salomon",
+    "cena": 2450,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/salomon-rx-marie-jeanne-black-1.jpg",
+    "dostupne_velikosti": [37, 38, 39, 40, 41, 42, 43],
+    "skladem": true
+  },
+  {
+    "id": 40,
+    "nazev": "Salomon XT-Pathway 2 'Nirvana'",
+    "znacka": "Salomon",
+    "cena": 1999,
+    "mena": "CZK",
+    "obrazek": "sneakers-imgs/salomon-xt-pathway-2-nirvana-1.jpg",
+    "dostupne_velikosti": [37,38, 39, 40, 41, 42],
+    "skladem": true
   }
+  
 ]
