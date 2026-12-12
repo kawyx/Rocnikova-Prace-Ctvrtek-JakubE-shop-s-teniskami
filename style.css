@@ -268,7 +268,6 @@ main {
 .continue-shopping:hover {
     color: var(--accent-color);
 }
-/* HORNÍ BANNER */
 
 .hero {
     position: relative;
@@ -291,10 +290,6 @@ main {
     );
 }
 
-
-
-/* NADPIS */
-
 .hero h1 {
     font-size: clamp(45px, 6vw, 75px);
     line-height: 1.05;
@@ -306,9 +301,6 @@ main {
     display: block;
     color: var(--accent-color);
 }
-
-
-/* MOBILNÍ ZOBRAZENÍ */
 
 @media (max-width: 768px) {
 
